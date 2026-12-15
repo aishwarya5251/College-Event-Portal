@@ -1,0 +1,145 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>College Fest</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <header>
+        <h1>College Fest 2026</h1>
+        <p>Welcome to our annual college festival</p>
+    </header>
+
+    <nav>
+        <a href="#home">Home</a>
+        <a href="#events">Events</a>
+        <a href="#schedule">Schedule</a>
+        <a href="#register">Registration</a>
+        <a href="#gallery">Gallery</a>
+        <a href="#contact">Contact</a>
+    </nav>
+
+    <main>
+        <section id="home">
+            <h2>About the Festival</h2>
+            <p>Our college is organising its annual fest. Students can take part in different activities, enjoy performances and spend a fun day with friends.</p>
+            <p><strong>Date:</strong> Add festival date</p>
+            <p><strong>Venue:</strong> College Campus</p>
+        </section>
+
+        <section id="events">
+            <h2>Events</h2>
+            <div class="events">
+                <div class="event">
+                    <h3>Music Competition</h3>
+                    <p>Show your singing or musical skills.</p>
+                    <p>Time: 10:00 AM</p>
+                </div>
+                <div class="event">
+                    <h3>Dance Competition</h3>
+                    <p>Perform solo or with your group.</p>
+                    <p>Time: 11:30 AM</p>
+                </div>
+                <div class="event">
+                    <h3>Drawing Competition</h3>
+                    <p>Show your creativity through art.</p>
+                    <p>Time: 01:00 PM</p>
+                </div>
+                <div class="event">
+                    <h3>Quiz Competition</h3>
+                    <p>Take part and test your knowledge.</p>
+                    <p>Time: 02:30 PM</p>
+                </div>
+            </div>
+        </section>
+
+        <section id="schedule">
+            <h2>Event Schedule</h2>
+            <table>
+                <tr>
+                    <th>Time</th>
+                    <th>Activity</th>
+                    <th>Venue</th>
+                </tr>
+                <tr>
+                    <td>09:30 AM</td>
+                    <td>Opening Ceremony</td>
+                    <td>Auditorium</td>
+                </tr>
+                <tr>
+                    <td>10:00 AM</td>
+                    <td>Music Competition</td>
+                    <td>Main Stage</td>
+                </tr>
+                <tr>
+                    <td>11:30 AM</td>
+                    <td>Dance Competition</td>
+                    <td>Main Stage</td>
+                </tr>
+                <tr>
+                    <td>01:00 PM</td>
+                    <td>Drawing Competition</td>
+                    <td>Room 105</td>
+                </tr>
+                <tr>
+                    <td>02:30 PM</td>
+                    <td>Quiz Competition</td>
+                    <td>Seminar Hall</td>
+                </tr>
+            </table>
+        </section>
+
+        <section id="register">
+            <h2>Event Registration</h2>
+            <form id="registrationForm">
+                <label for="studentName">Student Name:</label>
+                <input type="text" id="studentName" required>
+
+                <label for="email">Email:</label>
+                <input type="email" id="email" required>
+
+                <label for="department">Department:</label>
+                <input type="text" id="department" required>
+
+                <label for="eventName">Select Event:</label>
+                <select id="eventName" required>
+                    <option value="">Select an event</option>
+                    <option>Music Competition</option>
+                    <option>Dance Competition</option>
+                    <option>Drawing Competition</option>
+                    <option>Quiz Competition</option>
+                </select>
+
+                <button type="submit">Register</button>
+                <p id="message"></p>
+            </form>
+        </section>
+
+        <section id="gallery">
+            <h2>Event Gallery</h2>
+            <p>Some pictures from college activities and celebrations.</p>
+            <div class="gallery">
+                <img src="https://images.unsplash.com/photo-1501386761578-eac5c94b800a?w=500" alt="Students enjoying a music event">
+                <img src="https://images.unsplash.com/photo-1504609813442-a8924e83f76e?w=500" alt="People at a college event">
+                <img src="https://images.unsplash.com/photo-1513364776144-60967b0f800f?w=500" alt="Art and painting activity">
+            </div>
+        </section>
+
+        <section id="contact">
+            <h2>Contact Us</h2>
+            <p>For more information, contact the college event team.</p>
+            <p><strong>Email:</strong> collegefest@example.com</p>
+            <p><strong>Venue:</strong> College Campus</p>
+        </section>
+    </main>
+
+    <footer>
+        <p>College Fest 2026 | Organised by College Students</p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
